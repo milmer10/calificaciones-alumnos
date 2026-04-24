@@ -1,0 +1,6 @@
+def contar_resultado(calificacion, contApro, contRepro):
+    if calificacion <= 6:
+        contRepro += 1
+    else:
+        contApro += 1
+    return contApro, contRepro
