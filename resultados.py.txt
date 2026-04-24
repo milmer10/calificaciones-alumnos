@@ -1,0 +1,3 @@
+def mostrar(contApro,contRepro):
+print("El número de aprobados es.", contApro)
+print("El número de reprobados es:", contRepro)
